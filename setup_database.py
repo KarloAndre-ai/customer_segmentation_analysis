@@ -21,10 +21,10 @@ for table_name, file_path in datasets.items():
     df.to_sql(table_name, conn, if_exists='replace', index=False)
     
     print(f"{table_name} data has been successfully imported into the SQLite database.")
-    
+    print(f"{table_name}: {df.shape[0]:,} records successfully imported.")
+
 
 #close the database connection
 conn.close()
 
 print("Customers data has been successfully imported into the SQLite database.")
-
