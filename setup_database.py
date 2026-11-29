@@ -1,5 +1,8 @@
 import pandas as pd
 import sqlite3
+import os
+
+os.makedirs('database', exist_ok=True)
 
 # establishing database connection
 conn = sqlite3.connect('database/olist.db')
