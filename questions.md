@@ -6,6 +6,7 @@ The higher number of order items and payment records compared to orders suggests
 
 2.
 Are there missing values or duplicate records?
+Searching each dataset within orders, with the largest of missing values across the 5 datasets of 4,908. order_delivered_carrier_date was 1,783. order_delivered_customer_date of 2,965 and lastly with order_approved_at at 160. the next with missing value was products dataset with 610  across product_ categoryname, name, description_length, and photos_qty. 2 missing values across product_weight_g, length_cm, height_cm, width_cm. All to say, these miss_values cannot yet be determined that are actually missing values. For example, orders approved at could have been approved at the same location for multiple orders at once. Further analysis will elighten if they are truly missing values. 
 
 3.
 What is the date range of the dataset?
