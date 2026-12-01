@@ -1,5 +1,8 @@
 1.
 How many records exist in each table?
+The customers and orders tables each contain 99,441 records, while order_items contains 112,650 records, payments contains 103,886 records, and products contains 32,951 records.
+
+The higher number of order items and payment records compared to orders suggests that individual orders may contain multiple products or payment transactions. However, record counts alone are insufficient to determine whether data is missing or duplicated. Further data validation is necessary to confirm the integrity of the dataset.
 
 2.
 Are there missing values or duplicate records?

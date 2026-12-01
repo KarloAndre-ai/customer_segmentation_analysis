@@ -1,0 +1,39 @@
+import pandas as pd
+import sqlite3
+
+#establishing database connection
+conn = sqlite3.connect('database/olist.db')
+
+#question 1: how many records exist in each table?
+
+tables = ['customers', 'orders', 'order_items', 'payments', 'products']
+
+for table in tables:
+    query = f"SELECT COUNT(*) AS total_records FROM {table};"
+    result = pd.read_sql_query(query, conn)
+    print(f"{table}: \n {result}")
+
+
+
+print("\n")
+print("\n")
+#question 2: are there missing values or duplicate records?
+
+for table in tables:
+    query_missing = f"""
+    PRAGMA table_info({table});
+    """
+    result_missing = pd.read_sql_query(query_missing, conn)
+    columns = result_missing['name']
+
+    for name in columns:
+        query_missing_values = f"""
+        SELECT COUNT(*) - COUNT({name}) AS missing_values
+        FROM {table};
+        """
+        missing_result = pd.read_sql_query(query_missing_values, conn)
+        print(f"{table} - {name}: Missing Values: {missing_result.iloc[0, 0]}")
+
+
+
+conn.close()
