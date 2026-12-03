@@ -42,10 +42,31 @@ print("\n")
 query_data_range = """
     SELECT MIN(order_purchase_timestamp) AS first_order_date,
     MAX(order_purchase_timestamp) AS last_order_date
-    FROM orders
+    FROM orders;
 """
 
 date_query = pd.read_sql_query(query_data_range, conn)
 print(date_query)
+print("\n")
+
+
+
+#question 4: how many unique customers and orders exist?
+query_unique_customers = """
+    SELECT COUNT(DISTINCT customer_unique_id) AS unique_customers
+    FROM customers;
+"""
+query_uc = pd.read_sql(query_unique_customers, conn)
+print(query_uc)
+print("\n")
+
+query_unique_orders = """
+    SELECT COUNT(DISTINCT order_id) AS unique_orders
+    FROM orders;
+"""
+query_uo = pd.read_sql(query_unique_orders, conn)
+print(query_uo)
+print("\n")
+
 
 conn.close()
