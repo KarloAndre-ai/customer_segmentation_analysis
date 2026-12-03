@@ -35,5 +35,17 @@ for table in tables:
         print(f"{table} - {name}: Missing Values: {missing_result.iloc[0, 0]}")
 
 
+print("\n")
+print("\n")
+
+#question 3: what is the date range of the dataset? 
+query_data_range = """
+    SELECT MIN(order_purchase_timestamp) AS first_order_date,
+    MAX(order_purchase_timestamp) AS last_order_date
+    FROM orders
+"""
+
+date_query = pd.read_sql_query(query_data_range, conn)
+print(date_query)
 
 conn.close()

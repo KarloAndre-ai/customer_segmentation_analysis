@@ -10,7 +10,7 @@ Searching each dataset within orders, with the largest of missing values across 
 
 3.
 What is the date range of the dataset?
-
+Search, was checked and the earliest orders shipped is 09/04/2016 and the last order was 10/17/2018. This information shows this dataset is 2 years worth of data.
 4.
 How many unique customers and orders exist?
 
