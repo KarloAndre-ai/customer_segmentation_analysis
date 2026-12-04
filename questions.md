@@ -13,10 +13,11 @@ What is the date range of the dataset?
 Search, was checked and the earliest orders shipped is 09/04/2016 and the last order was 10/17/2018. This information shows this dataset is 2 years worth of data.
 4.
 How many unique customers and orders exist?
-dataset shows that 99,441 was the original amount but unique_customers is lower because some of those returning customers purchased multiple times to lower the amount down to 96,096
+dataset shows that 99,441 was the original amount but unique_customers is lower because some of those returning customers purchased multiple times to lower the amount down to 96,096.
 
 5.
 What percentage of orders were successfully delivered?
+97.020344% were successful.
 
 6.
 What is the total payment value of delivered orders?

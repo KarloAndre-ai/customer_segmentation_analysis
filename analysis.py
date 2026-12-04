@@ -69,4 +69,18 @@ print(query_uo)
 print("\n")
 
 
+#question 5: what percentage of orders were successfully delivered?
+query_successful_deliveries =  """
+    SELECT COUNT(CASE WHEN order_status = 'delivered' THEN 1 END) * 100.0 / COUNT(*) AS percentage_delivered
+    FROM orders;
+"""
+
+query_pd = pd.read_sql(query_successful_deliveries, conn)
+print(query_pd)
+print("\n")
+
+
+#question 6: what is the total payment value of delivered orders?
+
+
 conn.close()
