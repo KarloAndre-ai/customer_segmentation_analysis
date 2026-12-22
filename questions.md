@@ -22,6 +22,7 @@ What percentage of orders were successfully delivered?
 6.
 What is the total payment value of delivered orders?
 
+The total payment is $15,422,461.77.
 7.
 What is the average order value?
 

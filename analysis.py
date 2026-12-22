@@ -82,5 +82,19 @@ print("\n")
 
 #question 6: what is the total payment value of delivered orders?
 
+query_total_payment_value = """
+    SELECT SUM(payment_value) AS total_payment_value
+    FROM payments
+    INNER JOIN orders
+    ON orders.order_id = payments.order_id
+    WHERE orders.order_status = 'delivered';
+    """
+
+query_tp = pd.read_sql(query_total_payment_value, conn)
+print(query_tp)
+print("\n")
+
+
+
 
 conn.close()
