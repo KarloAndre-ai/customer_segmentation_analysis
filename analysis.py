@@ -94,6 +94,20 @@ query_tp = pd.read_sql(query_total_payment_value, conn)
 print(query_tp)
 print("\n")
 
+#question 7: what is the average order value?
+query_average_order_value = """
+    SELECT SUM(payment_value) / COUNT(DISTINCT orders.order_id) AS average_order_value
+    FROM payments
+    INNER JOIN orders
+    ON orders.order_id = payments.order_id
+    WHERE orders.order_status = 'delivered';
+
+"""
+
+query_aov = pd.read_sql(query_average_order_value, conn)
+print(query_aov)
+print("\n")
+
 
 
 

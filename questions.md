@@ -21,11 +21,11 @@ What percentage of orders were successfully delivered?
 
 6.
 What is the total payment value of delivered orders?
-
-The total payment is $15,422,461.77.
+The total payment is R$15,422,461.77.
 7.
 What is the average order value?
 
+The average order value is R$159.86. This allows us to create a baseline with future information to see if opporunities are available for the company to increase revenue through other products or at the very least increasing pricing to increase AOV. 
 8.
 Who are the top 10 customers by spending?
 
