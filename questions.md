@@ -32,6 +32,7 @@ The top 10 customers spending are in descending order starting with 0a0a92112bd4
 
 9.
 Which states have the highest customer spending?
+based off the data, theres three with noticable difference in spending. SP is at the top with R$5,770,266.19. afterwards, with R$3,714,575.74 in difference is the state, RJ at R$2,055,690.45. lastly, with only R$236,412.84 in difference is the state, MG at R$1,819,277.61. Total from the top 10 states was a revenue of R$13,473,558.24 and the top 3 making a total of R$9,645,234.25 making a total of 71% of the total revenue from the top 10 states.
 
 10.
 What percentage of customers are repeat customers?
