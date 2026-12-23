@@ -108,7 +108,23 @@ query_aov = pd.read_sql(query_average_order_value, conn)
 print(query_aov)
 print("\n")
 
+#who are the top 10 customers by spending?
 
+query_top_customers = """
+    SELECT customers.customer_unique_id, SUM(payments.payment_value) AS total_spending
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    INNER JOIN payments
+    ON orders.order_id = payments.order_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY customers.customer_unique_id
+    ORDER BY total_spending DESC
+    LIMIT 10;
+
+"""
+query_ts = pd.read_sql(query_top_customers, conn)
+print(query_ts)
 
 
 conn.close()

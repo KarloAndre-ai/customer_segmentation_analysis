@@ -28,6 +28,7 @@ What is the average order value?
 The average order value is R$159.86. This allows us to create a baseline with future information to see if opporunities are available for the company to increase revenue through other products or at the very least increasing pricing to increase AOV. 
 8.
 Who are the top 10 customers by spending?
+The top 10 customers spending are in descending order starting with 0a0a92112bd4c708ca5fde585afaa872 at R$13,664.08, da122df9eeddfedc1dc1f5349a1a690c at R$7,571.63, 763c8b1c9c68a0229c42c9fc6f662b93 at R$7,274.88, dc4802a71eae9be1dd28f5d788ceb526 at R$6,929.31, 459bef486812aa25204be022145caa62 at R$6,922.21, ff4159b92c40ebe40454e3e6a7c35ed6 at R$6,726.66, 4007669dec559734d6f53e029e360987 at R$6,081.54, eebb5dda148d3893cdaf5b5ca3040ccb at R$4,764.34, 48e1ac109decbb87765a3eade6854098 at R$4,681.78 and lastly c8460e4251689ba205045f3ea17884a1 at R$4,655.91. The data shows there is customers willing to spend. More information can be gathered to understand what products are being purchased and what the discrepancy can be from customer #1 to #2 of R$6,092.45 and #7 to #8 with a separation of R$1,317.20.
 
 9.
 Which states have the highest customer spending?
