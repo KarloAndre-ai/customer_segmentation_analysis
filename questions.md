@@ -36,6 +36,7 @@ based off the data, theres three with noticable difference in spending. SP is at
 
 10.
 What percentage of customers are repeat customers?
+the total customers were 93,358 and a repeat customer base of 2801 leaving a 3% of people who returned to purchase more. 
 
 11.
 What is the average number of orders per customer?

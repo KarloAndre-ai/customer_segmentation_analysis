@@ -144,6 +144,41 @@ query_state_spending = """
 query_ss = pd.read_sql(query_state_spending, conn)
 print(query_ss)
 
+# Question 10: What percentage of customers are repeat customers?
+
+query_repeat_customers = """
+    SELECT customers.customer_unique_id,
+           COUNT(DISTINCT orders.order_id) AS total_orders
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY customers.customer_unique_id
+    HAVING total_orders > 1;
+"""
+
+query_total_customers = """
+    SELECT COUNT(DISTINCT customer_unique_id) AS total_customers
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    WHERE orders.order_status = 'delivered';
+"""
+
+# Calculate total customers
+query_tc = pd.read_sql(query_total_customers, conn)
+total_customer_count = query_tc['total_customers'].iloc[0]
+print("Total customers:", total_customer_count)
+
+# Calculate repeat customers
+query_rc = pd.read_sql(query_repeat_customers, conn)
+repeat_customers_count = query_rc.shape[0]
+print("Repeat customers:", repeat_customers_count)
+
+# Calculate repeat customer percentage
+repeat_customer_percentage = (repeat_customers_count / total_customer_count) * 100
+print(f"Percentage of repeat customers: {repeat_customer_percentage:.2f}%")
+
 
 
 conn.close()
