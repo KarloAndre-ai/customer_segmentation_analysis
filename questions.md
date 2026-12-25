@@ -44,6 +44,7 @@ The average for orders per customer comes out to being 1.03342. This reinforces 
 
 12.
 Which payment methods are most frequently used?
+The most frequent used payment is credit card with 74,586. Next, boleto is 19,191 and voucher comes out at 5,493. lastly, debit card being used the least was at 1,486. 
 
 13.
 How recently has each customer purchased?

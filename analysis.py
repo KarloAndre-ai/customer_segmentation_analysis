@@ -192,6 +192,19 @@ query_avg_opc = """
 query_aopc = pd.read_sql(query_avg_opc, conn)
 print("Average number of orders per customer:", query_aopc)
 
+#question 12: which payment methods are most frequently used?
+
+query_payment_methods = """
+    SELECT payment_type, COUNT(*) AS total_payments
+    FROM payments
+    INNER JOIN orders
+    ON orders.order_id = payments.order_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY payment_type
+    ORDER BY total_payments DESC;
+    """
+query_pm = pd.read_sql(query_payment_methods, conn)
+print(query_pm)
 
 
 conn.close()
