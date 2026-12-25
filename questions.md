@@ -40,6 +40,7 @@ the total customers were 93,358 and a repeat customer base of 2801 leaving a 3% 
 
 11.
 What is the average number of orders per customer?
+The average for orders per customer comes out to being 1.03342. This reinforces the confirmation of 3% in repeat customers. The customers are only purchasing once. There is opportunity to create a retention plan to increase the average order per customer and overall revenue.
 
 12.
 Which payment methods are most frequently used?

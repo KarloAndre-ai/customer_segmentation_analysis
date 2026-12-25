@@ -179,6 +179,19 @@ print("Repeat customers:", repeat_customers_count)
 repeat_customer_percentage = (repeat_customers_count / total_customer_count) * 100
 print(f"Percentage of repeat customers: {repeat_customer_percentage:.2f}%")
 
+#question 11: what is the average number of orders per customer?
+query_avg_opc = """
+    SELECT COUNT(DISTINCT orders.order_id) * 1.0 / COUNT(DISTINCT customers.customer_unique_id) AS avg_order_per_customer
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    WHERE orders.order_status = 'delivered';
+
+"""
+
+query_aopc = pd.read_sql(query_avg_opc, conn)
+print("Average number of orders per customer:", query_aopc)
+
 
 
 conn.close()
