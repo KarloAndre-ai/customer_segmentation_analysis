@@ -48,6 +48,7 @@ The most frequent used payment is credit card with 74,586. Next, boleto is 19,19
 
 13.
 How recently has each customer purchased?
+based on the data, the most recent purchase date for 93,358 unique customres who had actual deliveries. this info allows the company to understand how recently customers have interacted with the business and identify customers who have become inactive. by calculating the number of days since each customer's last purchase, the company can identify opportunities to retain active customers and re-engage inactive customers through targets marketing, promotions, or personalized offers.
 
 14.
 How frequently does each customer purchase?
