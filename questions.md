@@ -62,10 +62,10 @@ How can customers be divided into meaningful segments?
 Which customer segments generate the most revenue?
 
 18.
-Visualize the distribution of customer spending.
+Visualize the distributi4-on of customer spending.
 
 19.
 Visualize customer segments and their revenue contribution.
-
+4
 20.
 Create a correlation heatmap of customer purchasing metrics.
