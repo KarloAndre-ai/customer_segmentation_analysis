@@ -207,5 +207,31 @@ query_payment_methods = """
 query_pm = pd.read_sql(query_payment_methods, conn)
 print(query_pm)
 
+# Question 13: How recently has each customer purchased?
+query_freq_purch = """
+    SELECT customers.customer_unique_id,
+           MAX(orders.order_purchase_timestamp) AS last_purchase_date
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY customers.customer_unique_id;
+"""
+
+query_fp = pd.read_sql(query_freq_purch, conn)
+
+
+query_fp['last_purchase_date'] = pd.to_datetime(query_fp['last_purchase_date'])
+
+
+reference_date = pd.to_datetime('2018-10-18')
+
+
+query_fp['Recency'] = (
+    reference_date - query_fp['last_purchase_date'].dt.normalize()
+).dt.days
+
+print(query_fp)
+
 
 conn.close()
