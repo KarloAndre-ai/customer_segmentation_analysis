@@ -234,4 +234,16 @@ query_fp['Recency'] = (
 print(query_fp)
 
 
+#question 14: how frequesntly does each customer purchase?
+query_frequency = """
+    SELECT customers.customer_unique_id, COUNT( DISTINCT orders.order_id) AS purchase_frequency
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY customers.customer_unique_id;    
+    """
+query_f = pd.read_sql(query_frequency, conn)
+print(query_f)
+
 conn.close()

@@ -52,6 +52,7 @@ based on the data, the most recent purchase date for 93,358 unique customres who
 
 14.
 How frequently does each customer purchase?
+The data shows purchase frequency from 93,358 customers with successful delivery orders. based on the findings 97% purchase only once, 3% make repeating purchases and this therefore reinforces and highlights the opportunity to improve customer retention. 
 
 15.
 How much has each customer spent?
