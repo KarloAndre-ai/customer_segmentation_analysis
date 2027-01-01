@@ -246,4 +246,22 @@ query_frequency = """
 query_f = pd.read_sql(query_frequency, conn)
 print(query_f)
 
+#question 15: how much has each customer spent?
+
+query_customer_spending = """
+    SELECT customers.customer_unique_id, SUM(payments.payment_value) AS total_spent
+    FROM customers
+    INNER JOIN orders
+    ON customers.customer_id = orders.customer_id
+    INNER JOIN payments
+    ON orders.order_id = payments.order_id
+    WHERE orders.order_status = 'delivered'
+    GROUP BY customers.customer_unique_id
+    ORDER BY total_spent DESC;
+    """
+
+query_cs = pd.read_sql(query_customer_spending, conn)
+print(query_cs)
+
+
 conn.close()

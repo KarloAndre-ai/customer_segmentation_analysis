@@ -56,6 +56,7 @@ The data shows purchase frequency from 93,358 customers with successful delivery
 
 15.
 How much has each customer spent?
+A total of 93,358 customers bought products. There is too many customers but to reference the data, the customer with the most spent is $3,664.08 and the one with the least amount spent is $9.59.
 
 16.
 How can customers be divided into meaningful segments?
